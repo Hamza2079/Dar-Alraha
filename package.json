@@ -1,0 +1,30 @@
+{
+  "name": "landing-page-2",
+  "version": "1.0.0",
+  "description": "Saudi Dream Home - Luxury Bedroom Furniture Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:css": "vite build",
+    "build:js": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "bedroom",
+    "furniture",
+    "saudi",
+    "riyadh"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "@tailwindcss/vite": "^4.1.18",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0"
+  }
+}
